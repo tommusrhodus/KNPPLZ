@@ -1,0 +1,18 @@
+{
+  "name": "knpplz",
+  "version": "1.0.0",
+  "description": "KNPPLZ — Space-Invaders-flavored bullet-heaven roguelite built with Phaser.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "phaser": "^3.80.1"
+  },
+  "devDependencies": {
+    "vite": "^5.4.10"
+  }
+}
